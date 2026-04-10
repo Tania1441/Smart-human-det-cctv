@@ -1,0 +1,7 @@
+ultralytics>=8.0.0
+flask>=3.0.0
+flask-cors>=4.0.0
+opencv-python>=4.8.0
+geocoder>=1.38.1
+supabase>=2.0.0
+numpy>=1.24.0
